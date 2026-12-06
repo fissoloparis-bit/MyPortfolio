@@ -111,7 +111,10 @@
         </p>
         <h1 class="hero__headline" data-headline></h1>
         <p class="hero__sub" data-sub></p>
-        <a class="hero__cta btn-glow" href="#approach" data-cta></a>
+        <div class="hero__actions">
+          <a class="hero__cta btn-glow" href="#approach" data-cta></a>
+          <a class="hero__cta hero__cta--ghost" href="#contact" data-resume target="_blank" rel="noopener">View resume</a>
+        </div>
       </div>
       <button type="button" class="hero__scroll-cue" data-scroll-cue aria-label="Scroll to explore">
         <svg viewBox="0 0 24 24" width="18" height="18"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -188,6 +191,15 @@
             </thead>
             <tbody data-practice-rows></tbody>
           </table>
+        </div>
+
+        <div class="practice__draft">
+          <div class="practice__draft-head">
+            <h3 data-draft-title>Suggested customer reply</h3>
+            <button type="button" class="practice__action" data-draft-copy hidden>Copy</button>
+          </div>
+          <p class="practice__draft-note" data-draft-note></p>
+          <div class="practice__draft-body" data-draft-body aria-live="polite"></div>
         </div>
 
         <div class="practice__foot">
