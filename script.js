@@ -1147,6 +1147,9 @@ const CONFIG = {
       link.addEventListener("click", () => setOpen(false));
     });
 
+    const closeBtn = panel.querySelector("[data-menu-close]");
+    if (closeBtn) closeBtn.addEventListener("click", () => setOpen(false));
+
     document.addEventListener("keydown", e => {
       if (e.key === "Escape") setOpen(false);
     });
