@@ -16,9 +16,11 @@ const CONFIG = {
 
   skills: [
     "Customer Service", "BPO Operations", "Telco & Financial Accounts",
-    "KPI & Scorecard Adherence", "Quality Assurance", "De-escalation",
+    "KPI & Scorecard Adherence", "Quality Assurance", "Escalation Management",
+    "De-escalation", "E-Commerce Operations", "Social Media Management",
     "Salesforce", "Zendesk", "HubSpot CRM", "Avaya", "Cisco Finesse",
-    "MS Office", "CSAT", "FCR", "AHT"
+    "MS Office Suite", "Data Entry & Navigation", "Etsy Seller Dashboard",
+    "Instagram Creator Tools", "CSAT", "FCR", "AHT"
   ],
   tabs: [
     {
@@ -63,7 +65,7 @@ const CONFIG = {
     },
     {
       label: "Quality & compliance",
-      metricValue: "60%+",
+      metricValue: "60%",
       metricLabel: "NPS / NSS, hit monthly",
       title: "Meeting the metrics that matter, consistently",
       body: "Consistently achieved 60% NPS and NSS scores on a monthly basis, meeting company-set performance metrics while ensuring team productivity and high-quality service delivery.",
@@ -76,9 +78,9 @@ const CONFIG = {
     {
       label: "Systems & tools",
       metricValue: "CRM",
-      metricLabel: "platforms used daily",
+      metricLabel: "platforms I work with",
       title: "Fluent in the tools support teams run on",
-      body: "Salesforce, Zendesk, HubSpot CRM, Avaya, and Cisco Finesse for daily operations, plus CRM-based systems for accurate back-office records of client-acquired products.",
+      body: "Salesforce, Zendesk, HubSpot CRM, Avaya, and Cisco Finesse, plus CRM-based systems for accurate back-office records of client-acquired products.",
       icon: `<svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
         <rect x="36" y="36" width="34" height="34" rx="6" opacity="0.8"/>
         <rect x="130" y="36" width="34" height="34" rx="6" opacity="0.8"/>
@@ -97,38 +99,56 @@ const CONFIG = {
   steps: [
     { title: "Listen first", body: "Get close to the workflow and the people in it before changing anything — most problems are visible once you actually look." },
     { title: "Follow the scorecard", body: "Treat KPI and scorecard adherence as the baseline, not the ceiling — CSAT, FCR, and AHT all tell you something different." },
-    { title: "Deliver, consistently", body: "Keep results steady month over month — a 100% attendance record and repeat 60%+ NPS/NSS scores aren't accidents." }
+    { title: "Deliver, consistently", body: "Keep results steady month over month — a 100% attendance record and repeat 60% NPS/NSS scores aren't accidents." }
   ],
 
   experienceHeading: "Where I've worked.",
   experience: [
     {
-      role: "Customer Service Representative — Xfinity account",
-      company: "Concentrix, Cebu Exchange, Cebu",
-      dates: "September 2026",
+      role: "Customer Service Representative — Keybank account",
+      company: "Concentrix, Mactan Newtown",
+      dates: "April 2026 – October 2026",
       bullets: [
-        "Directed a team of 10 technical support specialists, overseeing resolution of customer concerns across mobile, internet, TV, and landline services.",
-        "Consistently achieved 60% NPS and NSS scores on a monthly basis, meeting company-set performance metrics.",
-        "Leveraged CRM-based systems to maintain accurate back-office records of client-acquired products."
+        "Managed sensitive client financial data and banking transactions with precision and discretion, resolving daily concerns across online banking and digital platforms to ensure client trust and satisfaction.",
+        "Exceeded key performance metrics and scorecard targets consistently, ensuring high client satisfaction and efficient, accurate resolution of daily banking inquiries."
       ]
     },
     {
-      role: "Customer Service Representative — Keybank account",
-      company: "Concentrix, Mactan Newtown",
-      dates: "April 2026 – Present",
+      role: "Customer Service Representative — Xfinity account",
+      company: "Concentrix, Cebu Exchange, Cebu",
+      dates: "July 2025 – April 2026",
       bullets: [
-        "Manage sensitive client financial data and banking transactions with precision and discretion.",
-        "Resolve daily concerns across online banking and digital platforms to ensure client trust and satisfaction.",
-        "Achieve key performance metrics and scorecard targets consistently."
+        "Provided technical guidance and operational support to a team of 10 specialists, helping resolve customer concerns across mobile, internet, TV, and landline services.",
+        "Consistently achieved 60% NPS and NSS scores on a monthly basis, meeting company-set performance metrics while ensuring team productivity, effectiveness, and high-quality service delivery.",
+        "Leveraged CRM-based systems to maintain accurate back-office records of client-acquired products, proactively identifying and resolving issues to ensure clients received the full value of their services."
+      ]
+    },
+    {
+      role: "E-Commerce Product Listing Specialist — Courage For Jean",
+      company: "Remote / Freelance",
+      dates: "Freelance",
+      bullets: [
+        "Managed end-to-end e-commerce product listing for a client's Etsy shop, overseeing SEO optimization, pricing strategy, inventory control, and daily analytics to ensure optimal product performance and buyer engagement.",
+        "Handled customer service inquiries, returns, and refunds for Etsy listings, providing timely and professional support to maintain high buyer satisfaction and trust.",
+        "Utilized Etsy analytics and SEO tools to continuously improve product visibility and seasonal digital items such as holiday party games, ensuring consistent and effective listings."
+      ]
+    },
+    {
+      role: "Social Media Manager — Photography By Jean",
+      company: "Remote / Freelance",
+      dates: "Freelance",
+      bullets: [
+        "Managed an Instagram account for a photography business, posting regular photography content and developing engaging captions to attract potential clients and increase bookings.",
+        "Identified and researched potential business partners and leads through Instagram networking and outreach, expanding professional connections.",
+        "Curated visual content and maintained a consistent brand aesthetic to grow the follower base and enhance online presence for photography services."
       ]
     }
   ],
 
   stats: [
     { value: 10, suffix: "", label: "specialists directed" },
-    { value: 60, suffix: "%+", label: "monthly NPS / NSS" },
-    { value: 100, suffix: "%", label: "attendance record" },
-    { value: 13, suffix: "+ mo", label: "on each account" }
+    { value: 60, suffix: "%", label: "monthly NPS / NSS" },
+    { value: 100, suffix: "%", label: "attendance record" }
   ],
 
   credentialsHeading: "Education & certifications.",
@@ -186,7 +206,7 @@ const CONFIG = {
   projectsHeading: "Practice project: a small CRM, built to learn.",
   practice: {
     intro: "A self-directed exercise, not client work. After handling real customer accounts in the BPO industry, I built this small browser-based case tracker with made-up customers to practice organizing records and follow-ups the way a remote support or operations role would. Try it: move a case forward and watch the log and counts update.",
-    hint: "Click \"Move to\" on any case to advance it through the workflow. Everything here is fictional and resets when you reload.",
+    hint: "Click \"Move to\" to advance a case through the workflow, or \"Draft reply\" to see the customer message for its stage. Everything here is fictional and resets when you reload.",
     statuses: [
       { id: "new", label: "New", rule: "Log it with a clear summary and set a first follow-up date." },
       { id: "in-progress", label: "In progress", rule: "One owner, one next step, written down." },
@@ -202,6 +222,14 @@ const CONFIG = {
       { id: "CS-1006", customer: "Cobalt Logistics", issue: "Missing confirmation email for an order", priority: "Medium", status: "awaiting", followUpDays: -2 },
       { id: "CS-1007", customer: "Juniper Home Care", issue: "Address change not showing on account", priority: "Low", status: "resolved", followUpDays: null }
     ],
+    templates: {
+      "new": "Hi {customer} team,\n\nThanks for reaching out about \"{issue}\". I've logged this as case {id} and I'm looking into it now. {delay}I'll send you an update by {followUp}.\n\nIf anything changes on your side in the meantime, just reply to this message and it will be added to the case.\n\nBest regards,\nRhel",
+      "in-progress": "Hi {customer} team,\n\n{delay}Here's a quick update on case {id} (\"{issue}\"): I'm actively working on it and I have a clear next step. I'll follow up with you by {followUp}, or sooner if I have news.\n\nThank you for your patience while this gets sorted.\n\nBest regards,\nRhel",
+      "awaiting": "Hi {customer} team,\n\nI'm following up on case {id} (\"{issue}\"). {delay}To move forward, I need a quick reply from you with the details I asked for earlier. Once I have them, I can finish this right away.\n\nIf I haven't heard back by {followUp}, I'll check in again so this doesn't slip through the cracks.\n\nBest regards,\nRhel",
+      "resolved": "Hi {customer} team,\n\nGood news: case {id} (\"{issue}\") has been resolved. Could you take a moment to confirm everything looks right on your end? If anything still seems off, reply here and I'll reopen the case straight away.\n\nThank you for your patience, and for letting us help.\n\nBest regards,\nRhel"
+    },
+    draftNote: "A sample message with fictional details, written the way I'd update a customer at this stage. If a follow-up date has passed, the message apologizes for the delay.",
+    draftHint: "Choose \"Draft reply\" on any case, or move a case forward, to see the customer message for its current stage.",
     notes: [
       "One record per case, with one clear status and one owner. No duplicates, no orphaned entries.",
       "Write the summary so a teammate could pick it up cold: what happened, what was tried, what comes next.",
@@ -212,6 +240,9 @@ const CONFIG = {
   },
 
   changelog: [
+    "Practice project: a \"Draft reply\" panel shows the customer message for each case's stage (sample text, fictional data).",
+    "A \"View resume\" button in the hero, so the resume is one click away.",
+    "Reduced-motion fix: looping animations now stay still instead of flickering.",
     "New practice project: an interactive sample case tracker with a follow-up workflow (fictional data, clearly labeled).",
     "Added a cursor sparkle trail that echoes the logo mark.",
     "Print-friendly layout so the page comes out clean on paper or as a PDF.",
@@ -235,6 +266,14 @@ const CONFIG = {
     document.querySelector("[data-status-text]").textContent = CONFIG.availabilityStatus;
     document.querySelector("[data-sub]").textContent = CONFIG.sub;
     document.querySelector("[data-cta]").textContent = CONFIG.heroCta;
+
+    // secondary hero button: link straight to the resume if one is listed in socials
+    const resumeBtn = document.querySelector("[data-resume]");
+    const resume = CONFIG.socials.find(s => s.label === "Resume");
+    if (resumeBtn) {
+      if (resume && resume.url && resume.url !== "#") resumeBtn.href = resume.url;
+      else resumeBtn.remove();
+    }
 
     document.querySelector("[data-tabs-eyebrow]").textContent = CONFIG.tabsEyebrow;
     document.querySelector("[data-tabs-heading]").textContent = CONFIG.tabsHeading;
@@ -890,6 +929,7 @@ const CONFIG = {
     let cases = [];
     let filter = null;
     let log = [];
+    let selectedId = null;
 
     function load() {
       cases = cfg.cases.map(c => ({
@@ -898,6 +938,7 @@ const CONFIG = {
       }));
       filter = null;
       log = [];
+      selectedId = null;
     }
 
     function isOverdue(c) {
@@ -924,6 +965,7 @@ const CONFIG = {
         : `${c.id} ${reopened ? "reopened and moved" : "moved"} to ${label(c.status)}, follow-up set for ${fmt.format(c.followUp)}`;
       log.unshift({ time: timeFmt.format(new Date()), note });
       log = log.slice(0, 6);
+      selectedId = id;
       render();
       document.querySelector(`[data-advance="${id}"]`)?.focus();
     }
@@ -980,9 +1022,18 @@ const CONFIG = {
           <td data-label="Priority"><span class="practice__priority practice__priority--${c.priority.toLowerCase()}">${c.priority}</span></td>
           <td data-label="Status"><span class="practice__status practice__status--${c.status}">${label(c.status)}</span></td>
           <td data-label="Follow-up" class="${overdue ? "is-overdue" : ""}">${c.followUp ? fmt.format(c.followUp) + (overdue ? " (overdue)" : "") : "&mdash;"}</td>
-          <td data-label=""><button type="button" class="practice__action" data-advance="${c.id}" aria-label="${c.id}: ${nextLabel}">${nextLabel}</button></td>
+          <td data-label=""><div class="practice__actions">
+            <button type="button" class="practice__action" data-advance="${c.id}" aria-label="${c.id}: ${nextLabel}">${nextLabel}</button>
+            <button type="button" class="practice__action practice__action--quiet" data-draft="${c.id}" aria-label="${c.id}: Draft reply">Draft reply</button>
+          </div></td>
         `;
+        if (c.id === selectedId) tr.classList.add("is-selected");
         tr.querySelector("[data-advance]").addEventListener("click", () => advance(c.id));
+        tr.querySelector("[data-draft]").addEventListener("click", () => {
+          selectedId = c.id;
+          render();
+          document.querySelector(`[data-draft="${c.id}"]`)?.focus();
+        });
         rowsEl.appendChild(tr);
       });
     }
@@ -1000,10 +1051,58 @@ const CONFIG = {
       });
     }
 
+    function draftText(c) {
+      const today = startOfToday();
+      const overdue = isOverdue(c);
+      const followUpText = !c.followUp ? "" : (c.followUp <= today ? "the end of today" : fmt.format(c.followUp));
+      const values = {
+        customer: c.customer,
+        id: c.id,
+        issue: c.issue.charAt(0).toLowerCase() + c.issue.slice(1),
+        followUp: followUpText,
+        delay: overdue ? "Apologies for the delay in getting back to you. " : ""
+      };
+      return (cfg.templates[c.status] || "").replace(/\{(\w+)\}/g, (_, key) => values[key] ?? "");
+    }
+
+    const draftTitle = document.querySelector("[data-draft-title]");
+    const draftNote = document.querySelector("[data-draft-note]");
+    const draftBody = document.querySelector("[data-draft-body]");
+    const draftCopy = document.querySelector("[data-draft-copy]");
+
+    function renderDraft() {
+      const c = cases.find(x => x.id === selectedId);
+      if (!c) {
+        draftTitle.textContent = "Suggested customer reply";
+        draftNote.textContent = cfg.draftHint;
+        draftBody.textContent = "";
+        draftBody.hidden = true;
+        draftCopy.hidden = true;
+        return;
+      }
+      draftTitle.textContent = `Suggested reply for ${c.id}: ${label(c.status)}`;
+      draftNote.textContent = cfg.draftNote;
+      draftBody.textContent = draftText(c);
+      draftBody.hidden = false;
+      draftCopy.hidden = false;
+      draftCopy.textContent = "Copy";
+    }
+
+    draftCopy.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(draftBody.textContent);
+        draftCopy.textContent = "Copied!";
+        setTimeout(() => { draftCopy.textContent = "Copy"; }, 1800);
+      } catch (e) {
+        // clipboard unavailable, nothing to do
+      }
+    });
+
     function render() {
       renderSummary();
       renderRows();
       renderLog();
+      renderDraft();
     }
 
     // static parts: workflow stages and organization notes
