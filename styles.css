@@ -287,6 +287,30 @@ h1, h2{ font-family: var(--display); margin: 0; }
   pointer-events: auto;
   transform: translateY(0);
 }
+.mobile-nav__close{
+  position: absolute;
+  top: 1.5rem;
+  right: var(--gutter);
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: 1px solid rgba(237,237,236,0.18);
+  border-radius: 50%;
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+.mobile-nav__close:hover,
+.mobile-nav__close:focus-visible{
+  background: rgba(237,237,236,0.08);
+  border-color: rgba(237,237,236,0.35);
+}
 .mobile-nav a{
   text-decoration: none;
   color: var(--ink);
