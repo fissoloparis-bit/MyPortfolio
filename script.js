@@ -200,7 +200,7 @@ const CONFIG = {
   formEndpoint: "",
   socials: [
     { label: "LinkedIn", url: "https://www.linkedin.com/in/rhelruaya/" },
-    { label: "Resume", url: "https://drive.google.com/file/d/1w1VhU9XRQZhMFnvIyMJTM_Ebx-Y5nbUi/view?usp=drive_link" }
+    { label: "Resume", url: "https://drive.google.com/file/d/1d9EB2zyG2mEb6L_BA0e6x4DGTrCHlUEr/view?usp=sharing" }
   ],
 
   projectsHeading: "Practice project: a small CRM, built to learn.",
