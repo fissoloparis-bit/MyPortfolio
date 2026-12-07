@@ -21,9 +21,29 @@
 
 *, *::before, *::after{ box-sizing: border-box; }
 html{ scroll-behavior: smooth; }
+/* Reduced-motion: previous versions killed EVERY animation and transition,
+   which made the site look completely static on desktops/laptops where the
+   OS reports "reduce motion" (common on Windows). We now stop only the
+   continuous/looping motion and large movement, and keep the one-shot
+   entrance reveals and hover feedback so the site still feels alive. */
 @media (prefers-reduced-motion: reduce){
   html{ scroll-behavior: auto; }
-  *, *::before, *::after{ animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  .fabric-bg__sheen,
+  .marquee__track,
+  .right-now__dot,
+  .hero__scroll-cue,
+  .status-badge::before{
+    animation: none !important;
+  }
+  .hero__eyebrow,
+  .hero__headline,
+  .hero__sub,
+  .hero__status,
+  .hero__cta{
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }
 
 html{
